@@ -1,0 +1,32 @@
+#include "resource.h"
+
+1 RT_MANIFEST "RA3.exe.Manifest"
+1 VERSIONINFO
+FILEVERSION    0,10,0,0
+PRODUCTVERSION 0,10,0,0
+FILETYPE VFT_APP
+{
+	BLOCK "StringFileInfo"
+	{
+		BLOCK "040904E4"
+		{
+			VALUE "CompanyName", ""
+			VALUE "FileVersion", "0.10.0.0"
+			VALUE "FileDescription", "ra3btlc - RA3 1.12 / Corona 3.259 + BattleNet"
+			VALUE "InternalName", ""
+			VALUE "OriginalFilename", ""
+			VALUE "ProductName", "[RA3Bar] Red Alert 3 QuickLoader"
+			VALUE "ProductVersion", "0.10.0.0"
+		}
+	}
+	BLOCK "VarFileInfo" {
+		VALUE "Translation", 0x0409, 1252
+	}
+}
+
+DEFAULT_ICON    ICON   "ra3interesting.ico"
+AR_BACKGROUND   BITMAP "arbm.bmp"
+RA3BAR_LOGO     RCDATA "ra3bar.array"
+BUILTIN_ENGLISH RCDATA "ra3barlauncher_english.csf"
+BUILTIN_CHINESE RCDATA "ra3barlauncher_chinese.csf"
+PROXY_DLL       RCDATA "winmm_proxy.dll"

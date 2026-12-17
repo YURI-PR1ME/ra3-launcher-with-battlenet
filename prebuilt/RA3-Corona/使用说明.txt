@@ -1,0 +1,6 @@
+使用原来的 RA3.exe 启动。保留本文件夹内的 bin 目录。
+「原版 1.12 / 日冕 3.259」与「启用战网」独立选择。
+单机取消勾选「启用战网」，联机勾选即可。
+日冕请选择完整安装中的 CoronaData/Corona/corona_3.259.lyi。
+日冕联机还需战网 2.0 的 RA3BattleNetData/Contents/NativeDll.dll。
+启动器会记住选择，无需运行日冕客户端或 .command。
